@@ -3,6 +3,7 @@
 Offline static verifier for TypeScript, JavaScript, Python, Rust, and Go. Finds control-flow paths from entrypoints to critical side effects that skip authentication or a kill switch, detects evaluation-gaming patterns, and reduces module behavior to a weak bisimulation quotient. Never imports or executes the code under review.
 
 - **Package release (`v1.0.0`):** https://github.com/osukeaso/quotient-gate/releases/tag/v1.0.0 (`quotient-gate-1.0.0.tgz`)
+- **Instant offline Pro / Enterprise key (Base USDC):** https://polar-license-worker.x402-arbitrage-node.workers.dev/buy?product=quotient-gate
 - **Reproducible OSS benchmarks (4 public MCP repos, 48,835 functions in 45.9s):** [`BENCHMARKS.md`](BENCHMARKS.md)
 
 ## Install & run
